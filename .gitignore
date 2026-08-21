@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Request Lagu</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <div class="music-icon">🎵</div>
+
+            <h1>REQUEST LAGU</h1>
+
+            <p class="subtitle">
+                Silakan isi request lagu yang ingin kamu dengarkan
+            </p>
+
+            <form id="requestForm">
+
+                <div class="form-group">
+                    <label for="nama">Nama</label>
+
+                    <input
+                        type="text"
+                        id="nama"
+                        placeholder="Masukkan nama kamu"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="lagu">Judul Lagu</label>
+
+                    <input
+                        type="text"
+                        id="lagu"
+                        placeholder="Contoh: Separuh Aku"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="penyanyi">Penyanyi / Band</label>
+
+                    <input
+                        type="text"
+                        id="penyanyi"
+                        placeholder="Contoh: Noah"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="pesan">Pesan</label>
+
+                    <textarea
+                        id="pesan"
+                        placeholder="Tulis pesan atau salam..."
+                    ></textarea>
+                </div>
+
+                <button type="submit">
+                    🎵 KIRIM REQUEST
+                </button>
+
+            </form>
+
+            <div id="hasil" class="hasil"></div>
+
+            <div class="footer">
+                © 2026 Request Lagu
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
